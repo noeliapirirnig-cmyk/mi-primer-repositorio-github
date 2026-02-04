@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <header>
+        <h1>Lugares turisticos de Guatemala</h1>
+    </header>
+    <nav>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Sobre nosotros</a></li>
+        <li><a href="tours.html">Tours</a></li>
+        <li><a href="contacto.html">Contactos</a></li>
+    </nav>
+    <h2>contacto</h2>
+    <form action="#">
+        <label for="nombre">Nombre</label>
+        <input type="text"placeholder="escribe tu nombre" required>
+         <br>
+    <br>
+    <label for="correo">E-mail</label>
+    <input type="email" placeholder="Escribe tu correo" required>
+    <br>
+    <br>
+    <label for="tal">Tel</label>
+    <input type="tel" placeholder="0000-0000">
+    <br>
+    <br>
+    <textarea name="Comentario" id="Comentar" placeholder="Escribe tu Comentario" rows="15" cols="30"></textarea>
+    <br>
+    <dialog id="Confirmacion">
+        <p>
+            Formulario enviado exitosamente!!!🎀🧸🐱
+        </p>
+        <button onclick="Confirmacion.close()">cerrar</button>
+    </dialog>
+    <button onclick="Confirmacion.showModal()">Enviar Formulario</button>
+    </form>
+</body>
+</html>  
